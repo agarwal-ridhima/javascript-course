@@ -11,6 +11,7 @@
 10.90 * 2 + 20.95 + 4.99
 
 // Order of operations:
+// multiply divide done first, add subtract done after.. brackets done first and have highest priority
 1 + 1 * 3
 (1 + 1) * 3
 
@@ -19,6 +20,8 @@
 (20.95 + 7.99 * 2) * 0.1
 
 // Inaccuracies with Floats:
+// computers can only store in 0s and 1s while humans can count from 0 to 9 so there is mismatch in no. systems
+// only happens with some floats
 0.1 + 0.2
 20.95 + 7.99
 (2095 + 799) / 100
